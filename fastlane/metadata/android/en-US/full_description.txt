@@ -1,0 +1,36 @@
+Pet Life keeps each pet's feeding, medicines, vet visits and vaccines on your phone, with reminders. Tap Fed or Given, and everyone in your home can see it's done.
+
+It's free, it needs no account, and it works with no internet at all.
+
+WHAT YOU DO IN IT
+
+• Add every pet: dogs, cats, birds, rabbits, small pets, fish, reptiles, ferrets, horses and more, with a photo, birthday, microchip, allergies, insurance, vet and emergency vet.
+• Today shows every meal, medicine dose and care routine due today, with Fed, Given, Skip and Done buttons, Undo, and who did it.
+• Medicines every day, every few days, once a week, once a month or only when needed. Count what's left and get told when to refill. Pet Life keeps the schedule your vet gave you; it never suggests doses.
+• Vaccines with their due dates, vet visits with notes and costs, and a weight chart that points out a change of 10% or more.
+• Care routines like nail trims, litter changes and tank cleaning, every so many days.
+• Food on hand: enter the bag size and how much a day, and it tells you when it'll run out.
+• Optional reminders at feeding and medicine times, the week before and the day a vaccine is due, and the evening before and 2 hours before a vet visit. They come from your phone, with no internet.
+• Is it safe? Check a short list of common dangers like grapes, chocolate, xylitol and lilies for cats, kept on your phone, and see the signs that mean call a vet now, with your vets one tap away.
+• Pet questions: about 140 short answers to everyday questions about feeding, training, grooming, behavior, toys and travel, for dogs, cats, rabbits, small pets, birds, fish and reptiles. They're kept on your phone, and each one links to the article it comes from, so you can read more. There are no health or medicine answers: a health question shows you who to call instead, like your vet, an emergency vet or a pet poison line.
+• Print or save a pet sitter sheet, a health record for a new vet or boarding place, and a lost or found pet poster.
+• Add the people in your home, and share between phones with a backup file.
+• Light or dark, bigger text, pounds or kilograms, 12 or 24 hour clock.
+
+NO TRACKING
+
+There's no account, no ads and no analytics. Your pets and their records stay on your phone. Victis can't see them, and no one else can either.
+
+WORKS WITHOUT INTERNET
+
+The internet permission is optional and is only ever used to send a bug report you write. Nothing else in the app goes online, and your data stays on your phone. A source link in Pet questions opens in your phone's browser only when you tap it.
+
+NON-FREE NETWORK SERVICES
+
+Report a bug sends your words, the app version and the Android version to the Victis bug intake (bugs.victis.systems), only when you tap Send. A report written with no connection waits on the phone and goes when it's back online. The intake is not open source; it removes email addresses, links and long numbers and doesn't keep who sent it. Nothing else in the app goes online.
+
+FREE
+
+Pet Life is free, with nothing to buy.
+
+Pet Life keeps the records and schedule you enter. It isn't a vet and doesn't give medical advice. In an emergency, call your vet or an emergency vet.

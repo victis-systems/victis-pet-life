@@ -1,0 +1,3 @@
+• New: Pet questions. About 140 short answers to everyday pet care questions, kept on your phone, each with a link to the article it comes from. Search, pick your kind of pet, or browse by topic.
+• Health questions now show who to call: your vet, an emergency vet, or a pet poison line.
+• The AI question is gone. The internet permission is optional and is only ever used to send a bug report you write.

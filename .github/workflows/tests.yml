@@ -1,0 +1,35 @@
+# Runs the core tests and the app walk-through (the real index.html in jsdom).
+# No browser download, no network, no secrets.
+name: Tests
+
+# Minutes-saving (2026-12-05): no runs on push; pull requests to main or by hand only.
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Core tests and app walk-through
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install test tools
+        run: npm ci
+
+      - name: Run tests
+        run: npm test
